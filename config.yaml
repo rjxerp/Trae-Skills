@@ -1,0 +1,43 @@
+author: 'Markdown To Docx Tool'
+created_at: '2026-01-28'
+description: '将Markdown文档转换成docx文档的技能配置'
+version: 1.0.0
+
+# 转换配置
+conversion:
+  # 默认输出目录，留空表示与输入文件同目录
+  default_output_dir: ''
+  
+  # 转换选项
+  options:
+    # 是否启用详细输出
+    verbose: true
+    # 是否检查pandoc安装
+    check_pandoc: true
+
+# 错误处理
+error_handling:
+  # 是否在遇到错误时退出
+  exit_on_error: true
+  # 是否显示详细错误信息
+  show_details: true
+
+# 支持的文件格式
+supported_formats:
+  input:
+    - .md
+    - .markdown
+    - .mdown
+  output:
+    - .docx
+
+# 依赖项
+dependencies:
+  - name: pandoc
+    required: true
+    min_version: 2.0.0
+    install_url: https://pandoc.org/installing.html
+  - name: python
+    required: true
+    min_version: 3.6.0
+    install_url: https://www.python.org/downloads/
